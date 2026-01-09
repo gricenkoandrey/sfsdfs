@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Particle Control",
+  "description": "Control a particle physics simulation using hand gestures via the Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
